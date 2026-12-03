@@ -14,3 +14,4 @@ An interactive C++17 graphical application that generates and renders the **Koch
 * **Language:** C++17
 * **Graphics & Windowing:** SFML
 * **Build System:** CMake
+<img width="793" height="828" alt="image" src="https://github.com/user-attachments/assets/f4e9462d-6edc-4251-a692-d9d72f2a489b" />
